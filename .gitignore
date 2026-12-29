@@ -1,0 +1,20 @@
+node_modules/
+dist/
+data/
+.env*
+!.env.example
+.DS_Store
+release/
+deploy/
+
+# Local credentials and databases
+.npmrc
+*.pem
+*.key
+*.p12
+*.sqlite*
+*.db
+*.db-*
+*.log
+config.local.toml
+secrets/

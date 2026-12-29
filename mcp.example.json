@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "crm": {
+      "command": "npx",
+      "args": ["-y", "@linghao-ai/mdui-mcp@0.2.0"],
+      "env": {
+        "MDUI_URL": "http://127.0.0.1:5290",
+        "MDUI_BASE_PATH": "/mdui",
+        "MDUI_TOKEN": "<由客户端安全注入登录令牌原值>"
+      }
+    }
+  }
+}
